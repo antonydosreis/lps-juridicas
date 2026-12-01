@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adauto-viezze.falarcomadvogado.com.br/sitemap.xml

@@ -3,9 +3,16 @@
 
   <url>
     <loc>https://milton-castro-de-alcantara.falarcomadvogado.com.br</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://milton-castro-de-alcantara.falarcomadvogado.com.br/holding-patrimonial</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
 
 </urlset>

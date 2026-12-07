@@ -819,42 +819,9 @@
         <img width="48px" src="./assets/images/whatsapp.svg" alt="Botão do WhatsApp" />
     </a>
 
+    <!-- erp:click-tracking -->
     <script>
-                var clickTracking = {"endpoint":"https:\/\/erp.manure.marketing\/api\/landing-pages\/clicks","page":8336,"sig":"a340a6c984419fd65cc870e2a261472f","attribution_days":90}        var attribution = (function () {
-            var storageKey = 'lp_attribution'
-            var params = new URLSearchParams(window.location.search)
-            var saved = {}
-            try { saved = JSON.parse(localStorage.getItem(storageKey) || '{}') } catch (error) {}
-            if (saved.landed_at && Date.now() - saved.landed_at > clickTracking.attribution_days * 86400000) saved = { visitor: saved.visitor }
-            var fresh = {}
-            ;['gclid', 'gbraid', 'wbraid'].forEach(function (key) { if (params.get(key)) fresh[key] = params.get(key) })
-            var utms = {}
-            ;['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'fbclid'].forEach(function (key) { if (params.get(key)) utms[key] = params.get(key) })
-            if (Object.keys(fresh).length || Object.keys(utms).length) {
-                saved = { visitor: saved.visitor, landed_at: Date.now(), utms: utms, gclid: fresh.gclid, gbraid: fresh.gbraid, wbraid: fresh.wbraid }
-            }
-            saved.visitor = saved.visitor || (Date.now().toString(36) + Math.random().toString(36).slice(2, 12))
-            try { localStorage.setItem(storageKey, JSON.stringify(saved)) } catch (error) {}
-            return saved
-        })()
-        function registerWhatsappClick(cta) {
-            var body = JSON.stringify({ page: clickTracking.page, sig: clickTracking.sig, visitor: attribution.visitor, gclid: attribution.gclid, gbraid: attribution.gbraid, wbraid: attribution.wbraid, utms: attribution.utms, landed_at: attribution.landed_at, cta: cta, url: window.location.href })
-            try {
-                if (navigator.sendBeacon && navigator.sendBeacon(clickTracking.endpoint, new Blob([body], { type: 'text/plain' }))) return
-            } catch (error) {}
-            try { fetch(clickTracking.endpoint, { method: 'POST', body: body, mode: 'no-cors', keepalive: true }) } catch (error) {}
-        }
-                document.querySelectorAll('a[href^="https://wa.me"]').forEach(function (link) {
-            link.addEventListener('click', function () {
-                window.dataLayer = window.dataLayer || []
-                window.dataLayer.push({ event: 'whatsapp_click', cta_position: link.dataset.cta || 'button' })
-                                registerWhatsappClick(link.dataset.cta || 'button')
-                            })
-        })
-    </script>
-<!-- erp:click-tracking -->
-    <script>
-                var clickTracking = {"endpoint":"https:\/\/erp.manure.marketing\/api\/landing-pages\/clicks","visits_endpoint":"https:\/\/erp.manure.marketing\/api\/landing-pages\/visits","page":6784,"sig":"eb8f49c307d1de05a330e17b1d18564e","attribution_days":90}        var attribution = (function () {
+                var clickTracking = {"endpoint":"https:\/\/erp.manure.marketing\/api\/landing-pages\/clicks","visits_endpoint":"https:\/\/erp.manure.marketing\/api\/landing-pages\/visits","page":6784,"sig":"eb8f49c307d1de05a330e17b1d18564e","attribution_days":90};        var attribution = (function () {
             var storageKey = 'lp_attribution'
             var params = new URLSearchParams(window.location.search)
             var saved = {}

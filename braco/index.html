@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <link rel="canonical" href="https://braco.falarcomadvogado.com.br" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Holding e planejamento patrimonial para famílias — Guilherme Nunes Advocacia</title>
+    <meta name="theme-color" content="#111111" />
+    <title>Holding e planejamento patrimonial para famílias — Souza &amp; Nunes Consultoria Empresarial</title>
     <meta name="description" content="Há mais de 6 anos estruturamos holdings e planejamentos patrimoniais em todo o Brasil. Mais de R$ 150 milhões em patrimônio protegido e organizado. Diagnóstico patrimonial gratuito em 4 eixos." />
 
 
@@ -15,28 +16,30 @@
       "@graph": [
         {
           "@type": "LegalService",
-          "name": "Guilherme Nunes Advocacia",
+          "name": "Souza & Nunes Consultoria Empresarial",
           "url": "https://braco.falarcomadvogado.com.br",
           "description": "Há mais de 6 anos estruturamos holdings e planejamentos patrimoniais em todo o Brasil. Mais de R$ 150 milhões em patrimônio protegido e organizado. Diagnóstico patrimonial gratuito em 4 eixos.",
           "telephone": "+5521999507507",
-          "logo": "https://braco.falarcomadvogado.com.br/assets/images/logo.webp"
+          "logo": "https://braco.falarcomadvogado.com.br/assets/images/logo.svg"
         }
       ]
     }
     </script>
     <meta property="og:title" content="Sua família vai herdar um patrimônio — ou um inventário?" />
     <meta property="og:description" content="Diagnóstico patrimonial gratuito em 4 eixos. Mais de 6 anos e R$ 150 milhões em patrimônio protegido em todo o Brasil." />
-    <meta property="og:image" content="https://braco.falarcomadvogado.com.br/assets/images/about.webp" />
+    <meta property="og:image" content="https://braco.falarcomadvogado.com.br/assets/images/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:url" content="https://braco.falarcomadvogado.com.br" />
-    <meta property="og:site_name" content="Guilherme Nunes Advocacia" />
+    <meta property="og:site_name" content="Souza &amp; Nunes Consultoria Empresarial" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&display=swap" rel="stylesheet" />
 
     <style>
       :root {
-        --font-family: 'Manrope', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-        --font-heading: 'Lora', Georgia, serif;
+        --font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        --font-heading: var(--font-family);
         --base-font-size: 17px;
         --base-line-height: 1.6;
         --title-font-size: 2rem;
@@ -47,31 +50,29 @@
         --section-vertical-spacing: 64px;
         --base-gap: 24px;
 
-        --ink: #140a2b;
-        --plum: #24123f;
-        --plum-2: #2f1a52;
-        --gold: #c9a24a;
-        --gold-soft: #e5cf8f;
-        --violet: #6d3ae0;
-        --paper: #f7f4fb;
-        --paper-2: #efeaf6;
-        --text-color: #23163f;
-        --text-muted: #6b5f86;
+        /* Paleta do manual de marca Souza & Nunes (2026) */
+        --verde-vital: #6bba79;
+        --preto: #111111;
+        --branco: #ededed;
+        --verde-nevoa: #ecfff9;
+        --verde-profundo: #2f4743;
+        --text-color: var(--preto);
+        --text-muted: #4d5957;
 
-        --background-color: var(--paper);
-        --theme-color: var(--plum);
-        --border-color: rgba(36, 18, 63, 0.14);
+        --background-color: var(--branco);
+        --theme-color: var(--verde-profundo);
+        --border-color: rgba(17, 17, 17, 0.14);
         --border-light: rgba(255, 255, 255, 0.14);
         --card-bg: #ffffff;
         --shadow: rgba(0, 0, 0, 0.08);
 
-        --button-background-color: var(--gold);
-        --button-text-color: var(--ink);
-        --base-border-radius: 8px;
+        --button-background-color: var(--verde-vital);
+        --button-text-color: var(--preto);
+        --base-border-radius: 12px;
 
-        --background-color-foreground: var(--paper-2);
+        --background-color-foreground: var(--verde-nevoa);
         --text-color-foreground: var(--text-muted);
-        --theme-color-foreground: rgba(201, 162, 74, 0.12);
+        --theme-color-foreground: rgba(107, 186, 121, 0.14);
 
         --section-vertical-spacing-desktop: 88px;
       }
@@ -121,7 +122,7 @@
         font-family: var(--font-heading);
         font-weight: 600;
         line-height: var(--title-line-height);
-        letter-spacing: -0.01em;
+        letter-spacing: -0.025em;
       }
 
       a {
@@ -144,7 +145,7 @@
       h1 span,
       h2 span,
       h3 span {
-        color: var(--violet);
+        color: var(--verde-profundo);
       }
 
       .button {
@@ -152,6 +153,7 @@
         align-items: center;
         justify-content: center;
         gap: 8px;
+        font-family: inherit;
         font-weight: 700;
         background-color: var(--button-background-color);
         color: var(--button-text-color);
@@ -166,7 +168,7 @@
       }
 
       .button:hover {
-        background-color: var(--gold-soft);
+        background-color: var(--verde-nevoa);
         transform: translateY(-2px);
       }
 
@@ -186,8 +188,13 @@
       input:focus-visible,
       select:focus-visible,
       textarea:focus-visible {
-        outline: 3px solid var(--violet);
+        outline: 3px solid var(--verde-profundo);
         outline-offset: 3px;
+      }
+
+      .section.-dark :focus-visible,
+      .section.-ink :focus-visible {
+        outline-color: var(--verde-vital);
       }
 
       .section {
@@ -199,13 +206,60 @@
       }
 
       .section.-dark {
-        background-color: var(--plum);
+        background-color: var(--verde-profundo);
         color: #fff;
       }
 
       .section.-ink {
-        background-color: var(--ink);
+        background-color: var(--preto);
         color: #fff;
+      }
+
+      .section.-vital {
+        background-color: var(--verde-vital);
+        color: var(--preto);
+      }
+
+      /* Símbolo da marca ampliado e recortado, como nas aplicações do manual */
+      .section.-grafismo {
+        position: relative;
+        overflow: clip; /* "hidden" quebraria o texto fixo (sticky) ao lado do formulário */
+      }
+
+      .section.-grafismo .container {
+        position: relative;
+      }
+
+      .section.-grafismo::before {
+        content: '';
+        position: absolute;
+        top: 50%;
+        right: -260px;
+        width: 720px;
+        aspect-ratio: 312 / 284;
+        transform: translateY(-50%);
+        background-color: var(--verde-vital);
+        -webkit-mask: url('./assets/images/simbolo.svg') center / contain no-repeat;
+        mask: url('./assets/images/simbolo.svg') center / contain no-repeat;
+        opacity: 0.16;
+        pointer-events: none;
+      }
+
+      .section.-vital.-grafismo::before {
+        right: auto;
+        left: -320px;
+        background-color: var(--preto);
+        opacity: 0.08;
+      }
+
+      @media (min-width: 861px) {
+        .section.-grafismo::before {
+          width: 1180px;
+        }
+
+        .section.-vital.-grafismo::before {
+          left: -420px;
+        }
       }
 
       .section .title {
@@ -222,7 +276,11 @@
 
       .section.-dark .subtitle,
       .section.-ink .subtitle {
-        color: rgba(255, 255, 255, 0.78);
+        color: rgba(255, 255, 255, 0.8);
+      }
+
+      .section.-vital .subtitle {
+        color: var(--preto);
       }
 
       @media (min-width: 768px) {
@@ -245,7 +303,7 @@
         position: sticky;
         top: 0;
         z-index: 20;
-        background-color: var(--ink);
+        background-color: var(--preto);
         color: #fff;
         border-bottom: 1px solid var(--border-light);
         padding-block: 0;
@@ -258,10 +316,21 @@
         height: 72px;
       }
 
+      /* Manual: até 100px de largura a logo vai sem o descritivo; a partir de 150px, completa */
       .-nav .logo {
-        height: 40px;
-        width: auto;
-        object-fit: contain;
+        display: block;
+        width: 100px;
+        height: auto;
+      }
+
+      @media (min-width: 768px) {
+        .section.-nav .container {
+          height: 84px;
+        }
+
+        .-nav .logo {
+          width: 160px;
+        }
       }
 
       .-nav .button {
@@ -272,7 +341,10 @@
     <nav class="section -nav">
       <div class="container">
         <a href="#top">
-          <img src="./assets/images/logo.webp" alt="Logo Guilherme Nunes Advocacia" class="logo" />
+          <picture>
+            <source media="(min-width: 768px)" srcset="./assets/images/logo.svg" width="753" height="284" />
+            <img src="./assets/images/logo-compacta.svg" alt="Souza &amp; Nunes Consultoria Empresarial" class="logo" width="753" height="284" />
+          </picture>
         </a>
         <a class="button" href="#diagnostico">Diagnóstico gratuito</a>
       </div>
@@ -296,8 +368,8 @@
         }
 
         .-hero .kicker {
-          color: var(--gold-soft);
-          background-color: rgba(201, 162, 74, 0.12);
+          color: var(--verde-vital);
+          background-color: rgba(107, 186, 121, 0.12);
           border: 1px solid var(--border-light);
           font-weight: 700;
           font-size: 0.75rem;
@@ -307,6 +379,7 @@
           display: inline-block;
           text-transform: uppercase;
           letter-spacing: 0.5px;
+          align-self: flex-start;
           order: 1; /* Posição 1 no mobile */
         }
 
@@ -317,12 +390,29 @@
           order: 2; /* Posição 2 no mobile */
         }
 
+        @media (max-width: 480px) {
+          .-hero .kicker {
+            font-size: 0.66rem;
+            letter-spacing: 0.2px;
+            padding-inline: 14px;
+          }
+        }
+
+        .-hero .title em {
+          font-style: normal;
+          font-weight: 300;
+        }
+
+        .-hero .title span {
+          color: var(--verde-vital);
+        }
+
         .-hero .video-box {
           position: relative;
           aspect-ratio: 9/16;
-          background-color: var(--plum-2);
+          background-color: var(--verde-profundo);
           border: 1px solid var(--border-light);
-          border-radius: var(--base-border-radius);
+          border-radius: 28px;
           overflow: hidden;
           width: 100%;
           max-width: 420px;
@@ -364,7 +454,7 @@
           content: '';
           position: absolute;
           inset: 0;
-          background: rgba(20, 10, 43, 0.6);
+          background: rgba(17, 17, 17, 0.55);
           z-index: 1;
         }
 
@@ -374,11 +464,11 @@
           width: 72px;
           height: 72px;
           border-radius: 50%;
-          background-color: var(--gold);
+          background-color: var(--verde-vital);
           display: grid;
           place-items: center;
           margin-bottom: 24px;
-          color: var(--ink);
+          color: var(--preto);
           font-size: 1.6rem;
           transition: transform 0.2s ease;
         }
@@ -433,7 +523,7 @@
           display: block;
           font-family: var(--font-heading);
           font-size: 1.75rem;
-          color: var(--gold-soft);
+          color: var(--verde-vital);
           line-height: 1;
         }
 
@@ -473,12 +563,12 @@
           }
         }
       </style>
-      <section class="section -ink -hero" id="top">
+      <section class="section -ink -grafismo -hero" id="top">
         <div class="container">
           <div class="grid">
             <div class="content">
               <p class="kicker">Para famílias com patrimônio relevante</p>
-              <h1 class="title">Sua família vai herdar um patrimônio. Ou vai herdar um inventário?</h1>
+              <h1 class="title"><em>Sua família vai herdar um patrimônio.</em> Ou vai herdar um <span>inventário?</span></h1>
               <p class="subtitle">Há mais de 6 anos estruturamos holdings e planejamentos patrimoniais para famílias em todo o Brasil. Nosso trabalho começa com um diagnóstico detalhado em 4 eixos, revelando exatamente o que sua família precisa e o que não precisa. Analisar o seu caso antes de propor qualquer coisa é nossa obrigação.</p>
               <div class="cta-group">
                 <a class="button" href="#diagnostico">Solicitar diagnóstico gratuito</a>
@@ -486,7 +576,7 @@
             </div>
             <div class="video-box" id="hero-video-container">
               <div class="video-thumbnail" id="hero-video-thumbnail">
-                <div class="video-play">▶</div>
+                <div class="video-play">▶&#xFE0E;</div>
                 <div class="video-info">
                   <strong>Dr. Guilherme Nunes explica a conta que a família não vê</strong>
                   <small>Vídeo de 2 minutos</small>
@@ -537,6 +627,7 @@
         }
 
         .-form .main-form {
+          scroll-margin-top: 104px;
           background-color: var(--card-bg);
           color: var(--text-color);
           padding: 32px 24px;
@@ -567,7 +658,7 @@
         .-form input:focus,
         .-form select:focus,
         .-form textarea:focus {
-          border-color: var(--violet);
+          border-color: var(--verde-profundo);
           outline: none;
         }
 
@@ -592,6 +683,13 @@
           width: 100%;
           margin-top: 24px;
           font-size: 1.05rem;
+        }
+
+        @media (max-width: 480px) {
+          .-form .button {
+            padding-inline: 8px;
+            font-size: 0.95rem;
+          }
         }
 
         .-form .msg {
@@ -626,11 +724,11 @@
           }
 
           .-form .main-form {
-            padding: 40px 32px;
+            padding: 40px 36px;
           }
         }
       </style>
-      <section class="section -dark -form">
+      <section class="section -vital -grafismo -form">
         <div class="container">
           <div class="grid">
             <div class="content">
@@ -719,8 +817,13 @@
           margin-bottom: 12px;
         }
 
+        .-fears .fear-icon,
+        .-fears .fear-fact svg {
+          flex-shrink: 0;
+        }
+
         .-fears .fear-icon {
-          background-color: var(--paper-2);
+          background-color: var(--verde-nevoa);
           width: 56px;
           height: 56px;
           border-radius: 12px;
@@ -732,7 +835,7 @@
         .-fears .fear-icon svg {
           width: 28px;
           height: 28px;
-          stroke: var(--violet);
+          stroke: var(--verde-profundo);
           fill: none;
           stroke-width: 2;
           stroke-linecap: round;
@@ -745,7 +848,7 @@
         }
 
         .-fears .fear-item h3 span {
-          color: var(--violet);
+          color: var(--verde-profundo);
           font-family: var(--font-heading);
           font-size: 1.6rem;
           display: block;
@@ -767,7 +870,12 @@
           font-weight: 600;
           font-size: 0.9rem;
           line-height: 1.4;
-          color: var(--plum-2);
+          color: var(--verde-profundo);
+        }
+
+        .-fears .fear-fact svg {
+          width: 20px;
+          height: 20px;
         }
 
         @media (min-width: 768px) {
@@ -780,7 +888,7 @@
       <section class="section -fears">
         <div class="container">
           <div class="header">
-            <h2 class="title">O que acontece a família que não planeja?</h2>
+            <h2 class="title">O que acontece com a família que não planeja?</h2>
             <p class="subtitle">Protegemos o seu patrimônio contra quatro problemas que chegam sem avisar.</p>
           </div>
           <div class="grid">
@@ -796,7 +904,7 @@
               </div>
               <p>A reforma tributária tornou o ITCMD progressivo e alterou a base de cálculo patrimonial. Quem não se antecipar para o planejamento pagará muito mais caro.</p>
               <div class="fear-fact">
-                <svg xmlns="http://www.w3.org/2000/svg" height="24" fill="var(--violet)" viewBox="0 -960 960 960">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24" fill="var(--verde-profundo)" viewBox="0 -960 960 960">
                   <path d="m612-292 56-56-148-148v-184h-80v216zM480-80q-83 0-156-31.5T197-197t-85.5-127T80-480t31.5-156T197-763t127-85.5T480-880t156 31.5T763-763t85.5 127T880-480t-31.5 156T763-197t-127 85.5T480-80m0-80q133 0 226.5-93.5T800-480t-93.5-226.5T480-800t-226.5 93.5T160-480t93.5 226.5T480-160" />
                 </svg>
                 <span>Alíquotas de até 8% entram em vigor a partir de 01/01/2027 na maioria dos estados</span>
@@ -816,7 +924,7 @@
               </div>
               <p>Sem diretrizes escritas, a partilha se transforma em conflito. Relações familiares de uma vida inteira se rompem na disputa por imóveis e contas.</p>
               <div class="fear-fact">
-                <svg xmlns="http://www.w3.org/2000/svg" height="24" fill="var(--violet)" viewBox="0 -960 960 960">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24" fill="var(--verde-profundo)" viewBox="0 -960 960 960">
                   <path d="m424-296 282-282-56-56-226 226-114-114-56 56zm56 216q-83 0-156-31.5T197-197t-85.5-127T80-480t31.5-156T197-763t127-85.5T480-880t156 31.5T763-763t85.5 127T880-480t-31.5 156T763-197t-127 85.5T480-80m0-80q134 0 227-93t93-227-93-227-227-93-227 93-93 227 93 227 227 93m0-320" />
                 </svg>
                 <span>Prevenir o conflito com regras claras custa uma fração de um litígio judicial</span>
@@ -833,7 +941,7 @@
               </div>
               <p>O que não está protegido está exposto. Um risco empresarial ou divórcio de um herdeiro pode comprometer o patrimônio pessoal de toda a família.</p>
               <div class="fear-fact">
-                <svg xmlns="http://www.w3.org/2000/svg" height="24" fill="var(--violet)" viewBox="0 -960 960 960">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24" fill="var(--verde-profundo)" viewBox="0 -960 960 960">
                   <path d="M234-276q51-39 114-61.5T480-360t132 22.5T726-276q35-41 54.5-93T800-480q0-133-93.5-226.5T480-800t-226.5 93.5T160-480q0 59 19.5 111t54.5 93m146.5-204.5Q340-521 340-580t40.5-99.5T480-720t99.5 40.5T620-580t-40.5 99.5T480-440t-99.5-40.5M480-80q-83 0-156-31.5T197-197t-85.5-127T80-480t31.5-156T197-763t127-85.5T480-880t156 31.5T763-763t85.5 127T880-480t-31.5 156T763-197t-127 85.5T480-80m100-95.5q47-15.5 86-44.5-39-29-86-44.5T480-280t-100 15.5-86 44.5q39 29 86 44.5T480-160t100-15.5M523-537q17-17 17-43t-17-43-43-17-43 17-17 43 17 43 43 17 43-17m-43 317" />
                 </svg>
                 <span>Cláusulas de incomunicabilidade e impenhorabilidade protegem o acervo</span>
@@ -854,7 +962,7 @@
               </div>
               <p>A família paga impostos, custas processuais e advogado para receber o que já é dela por direito. E enquanto isso, os bens permanecem travados.</p>
               <div class="fear-fact">
-                <svg xmlns="http://www.w3.org/2000/svg" height="24" fill="var(--violet)" viewBox="0 -960 960 960">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24" fill="var(--verde-profundo)" viewBox="0 -960 960 960">
                   <path d="m612-292 56-56-148-148v-184h-80v216zM480-80q-83 0-156-31.5T197-197t-85.5-127T80-480t31.5-156T197-763t127-85.5T480-880t156 31.5T763-763t85.5 127T880-480t-31.5 156T763-197t-127 85.5T480-80m0-80q133 0 226.5-93.5T800-480t-93.5-226.5T480-800t-226.5 93.5T160-480t93.5 226.5T480-160" />
                 </svg>
                 <span>Custo médio de 10% a 15% do patrimônio · 2 a 5 anos de bloqueio judicial</span>
@@ -893,7 +1001,7 @@
         }
 
         .-ledger .row.-head {
-          background-color: var(--paper-2);
+          background-color: var(--verde-nevoa);
           color: var(--text-color);
           font-weight: 800;
           font-size: 1rem;
@@ -947,7 +1055,7 @@
           font-family: var(--font-heading);
           font-size: 1.8rem;
           font-weight: 700;
-          color: var(--ink);
+          color: var(--preto);
           white-space: nowrap;
         }
 
@@ -956,7 +1064,7 @@
         }
 
         .-ledger .row.-total {
-          background-color: var(--plum);
+          background-color: var(--verde-profundo);
           color: #fff;
         }
 
@@ -965,7 +1073,7 @@
         }
 
         .-ledger .row.-total .row-content span {
-          color: var(--gold-soft);
+          color: var(--verde-vital);
           font-size: 1.3rem;
         }
 
@@ -974,7 +1082,7 @@
         }
 
         .-ledger .row.-total .amt {
-          color: var(--gold-soft);
+          color: var(--verde-vital);
           font-size: 2.4rem;
         }
 
@@ -1052,7 +1160,7 @@
         }
 
         .-timeline .header .title span {
-          color: var(--gold-soft);
+          color: var(--verde-vital);
         }
 
         .-timeline .header .subtitle {
@@ -1094,15 +1202,15 @@
           width: 16px;
           height: 16px;
           border-radius: 50%;
-          background-color: var(--ink);
-          border: 2px solid var(--gold-soft);
+          background-color: var(--verde-profundo);
+          border: 2px solid var(--verde-vital);
           z-index: 2;
         }
 
         .-timeline .item b {
           font-family: var(--font-heading);
           font-size: 1.4rem;
-          color: var(--gold-soft);
+          color: var(--verde-vital);
           font-weight: 700;
           line-height: 1.1;
         }
@@ -1114,7 +1222,7 @@
         }
 
         .-timeline .item.-now {
-          background: linear-gradient(90deg, rgba(201, 162, 74, 0.15), transparent);
+          background: linear-gradient(90deg, rgba(107, 186, 121, 0.15), transparent);
           border-radius: var(--base-border-radius);
           padding: 24px 24px 40px 48px;
           margin: -24px -24px 24px -16px;
@@ -1123,9 +1231,9 @@
         .-timeline .item.-now::before {
           top: 28px;
           left: 14px;
-          background-color: var(--gold);
-          border-color: var(--gold);
-          box-shadow: 0 0 0 4px rgba(201, 162, 74, 0.3);
+          background-color: var(--verde-vital);
+          border-color: var(--verde-vital);
+          box-shadow: 0 0 0 4px rgba(107, 186, 121, 0.3);
         }
 
         .-timeline .item.-now b {
@@ -1140,7 +1248,7 @@
 
         .-timeline .note {
           font-size: 0.9rem;
-          color: rgba(255, 255, 255, 0.5);
+          color: rgba(255, 255, 255, 0.7);
           margin-top: 48px;
           line-height: 1.5;
         }
@@ -1167,7 +1275,7 @@
           }
         }
       </style>
-      <section class="section -ink -timeline">
+      <section class="section -dark -timeline">
         <div class="container">
           <div class="header">
             <h2 class="title">A holding morreu com a reforma tributária? <span>Não. Ela apenas mudou de função.</span></h2>
@@ -1222,10 +1330,10 @@
           position: absolute;
           left: 0;
           top: 0;
-          color: var(--gold);
+          color: var(--verde-profundo);
           font-family: var(--font-heading);
-          font-size: 1.8rem;
-          font-weight: 700;
+          font-size: 1.6rem;
+          font-weight: 300;
           line-height: 1;
         }
 
@@ -1244,7 +1352,7 @@
         .-method .reject-box {
           margin-top: 64px;
           padding: 32px;
-          background-color: var(--paper-2);
+          background-color: var(--verde-nevoa);
           border: 1px solid var(--border-color);
           border-radius: var(--base-border-radius);
           display: flex;
@@ -1254,7 +1362,7 @@
 
         .-method .reject-header h3 {
           font-size: 1.5rem;
-          color: var(--ink);
+          color: var(--preto);
           margin-bottom: 8px;
         }
 
@@ -1316,7 +1424,7 @@
           <div class="grid">
             <div class="item">
               <h3>Finalidade</h3>
-              <p>O objetivo é proteger bens, planejar a sucessão, otimizar carga tributária ou apenas organizar a gestão familiar? As vezes o que você acha que precisa pode não ser o que realmente resolve a sua situação.</p>
+              <p>O objetivo é proteger bens, planejar a sucessão, otimizar carga tributária ou apenas organizar a gestão familiar? Às vezes o que você acha que precisa pode não ser o que realmente resolve a sua situação.</p>
             </div>
             <div class="item">
               <h3>Objeto do Patrimônio</h3>
@@ -1402,7 +1510,7 @@
         .-cases .card {
           flex: 0 0 85%;
           scroll-snap-align: center;
-          background-color: var(--plum-2);
+          background-color: #1c1c1c;
           border: 1px solid var(--border-light);
           border-radius: var(--base-border-radius);
           display: flex;
@@ -1419,15 +1527,15 @@
 
         .-cases .card-badge {
           align-self: flex-start;
-          background-color: rgba(201, 162, 74, 0.12);
-          color: var(--gold-soft);
+          background-color: rgba(107, 186, 121, 0.12);
+          color: var(--verde-vital);
           font-size: 0.75rem;
           font-weight: 800;
           text-transform: uppercase;
           letter-spacing: 1px;
           padding: 6px 16px;
           border-radius: 50px;
-          border: 1px solid rgba(201, 162, 74, 0.25);
+          border: 1px solid rgba(107, 186, 121, 0.25);
           margin-bottom: 24px;
         }
 
@@ -1445,7 +1553,7 @@
         }
 
         .-cases .card-solution {
-          background-color: var(--ink);
+          background-color: var(--verde-profundo);
           padding: 24px 32px;
           border-top: 1px solid var(--border-light);
           display: flex;
@@ -1457,13 +1565,13 @@
           flex-shrink: 0;
           width: 24px;
           height: 24px;
-          color: var(--gold-soft);
+          color: var(--verde-vital);
           margin-top: 2px;
         }
 
         .-cases .card-solution-text {
-          font-weight: 600;
-          color: var(--gold-soft);
+          font-weight: 500;
+          color: var(--verde-nevoa);
           font-size: 0.85rem;
           line-height: 1.5;
         }
@@ -1484,10 +1592,10 @@
           }
         }
       </style>
-      <section class="section -dark -cases">
+      <section class="section -ink -cases">
         <div class="container">
           <h2 class="title">Exemplos de famílias que se planejaram e governam o próprio destino</h2>
-          <p class="subtitle">Análise de três exemplos práticos de nosso acervo confidencial. Os nomes e valors não importam aqui, e sim a inteligência do desenho societário.</p>
+          <p class="subtitle">Análise de três exemplos práticos de nosso acervo confidencial. Os nomes e valores não importam aqui, e sim a inteligência do desenho societário.</p>
           <div class="grid">
             <div class="card">
               <div class="card-body">
@@ -1551,7 +1659,7 @@
           position: relative;
           aspect-ratio: 4/5;
           object-fit: cover;
-          border-radius: var(--base-border-radius);
+          border-radius: 28px;
           box-shadow: 0 20px 40px var(--shadow);
           overflow: hidden;
         }
@@ -1606,8 +1714,8 @@
           justify-content: center;
           width: 28px;
           height: 28px;
-          background-color: rgba(201, 162, 74, 0.15);
-          color: var(--gold);
+          background-color: var(--verde-vital);
+          color: var(--preto);
           border-radius: 50%;
           margin-top: 2px;
         }
@@ -1619,7 +1727,7 @@
         }
 
         .-about .feature-item strong {
-          color: var(--ink);
+          color: var(--preto);
           font-weight: 800;
         }
 
@@ -1639,7 +1747,7 @@
             </picture>
             <div class="content">
               <h2 class="title">Dr. Guilherme Nunes</h2>
-              <p class="subtitle">Mais de 10 anos dedicados à advocacia, seis deles exclusivamente na estruturação de holdings, sucessão e proteção patrimonial atendendo familias em todo o Brasil.</p>
+              <p class="subtitle">Mais de 10 anos dedicados à advocacia, seis deles exclusivamente na estruturação de holdings, sucessão e proteção patrimonial atendendo famílias em todo o Brasil.</p>
 
               <ul class="features-list">
                 <li class="feature-item">
@@ -1715,7 +1823,7 @@
 
         .-faq summary::after {
           content: '+';
-          color: var(--gold-soft);
+          color: var(--verde-vital);
           font-size: 1.6rem;
           line-height: 1;
         }
@@ -1731,17 +1839,17 @@
           line-height: 1.7;
         }
       </style>
-      <section class="section -ink -faq">
+      <section class="section -dark -faq">
         <div class="container">
           <h2 class="title">Dúvidas que esclarecemos com frequência</h2>
           <div class="box">
             <details>
               <summary>A abertura de uma Holding ainda vale a pena frente à Reforma Tributária?</summary>
-              <p>Absolutamente, porém a sua viabilidade estratégica mudou. A holding deixa, pouco a pouco, de ser uma ferramenta voltada estritamente à redução superficial do ITCMD e reforça sua natureza principal: servir de veículo para governar o acervo da família, blindar as quotas de riscos empresariais e otimizar fortemente o aspecto fiscal em locações (muito eficiente no novo arranjo do IVA). Ressaltamos que famílias que estruturaram suas holdings antes de 2026 devem passar por uma revisão urgente.</p>
+              <p>Em muitos casos, sim, mas a sua viabilidade estratégica mudou. A holding deixa, pouco a pouco, de ser uma ferramenta voltada estritamente à redução superficial do ITCMD e reforça sua natureza principal: servir de veículo para governar o acervo da família, blindar as quotas de riscos empresariais e otimizar fortemente o aspecto fiscal em locações (muito eficiente no novo arranjo do IVA). Ressaltamos que famílias que estruturaram suas holdings antes de 2026 devem passar por uma revisão urgente.</p>
             </details>
             <details>
               <summary>Minha família já possui Holding, preciso tomar alguma atitude?</summary>
-              <p>Exatamente. A base de cálculo legal das quotas sofrerá mutação, bem como a tributação final incidente sobre receitas de aluguéis e regras de liberação de dividendos aos herdeiros e patriarcas. Nosso escritório elabora revisões completas focadas no pós-reforma para ajustar estatutos, cláusulas societárias e a efetiva substância econômica das distribuições.</p>
+              <p>Na maioria dos casos, vale fazer uma revisão. A base de cálculo legal das quotas sofrerá mutação, bem como a tributação final incidente sobre receitas de aluguéis e regras de liberação de dividendos aos herdeiros e patriarcas. Nosso escritório elabora revisões completas focadas no pós-reforma para ajustar estatutos, cláusulas societárias e a efetiva substância econômica das distribuições.</p>
             </details>
             <details>
               <summary>Como funcionam os custos honorários do planejamento?</summary>
@@ -1767,7 +1875,7 @@
 
     <style>
       .footer {
-        background-color: var(--plum);
+        background-color: var(--preto);
         color: rgba(255, 255, 255, 0.6);
         padding: 48px 0;
         font-size: 0.9rem;
@@ -1782,6 +1890,12 @@
         flex-wrap: wrap;
       }
 
+      .footer .logo {
+        width: 180px;
+        height: auto;
+        flex-shrink: 0;
+      }
+
       .footer a {
         color: rgba(255, 255, 255, 0.9);
       }
@@ -1789,12 +1903,16 @@
       @media (min-width: 768px) {
         .footer .container {
           flex-direction: row;
+          flex-wrap: nowrap;
+          align-items: center;
+          gap: 48px;
         }
       }
     </style>
     <footer class="footer">
       <div class="container">
-        <div>Guilherme Nunes Advocacia · Av. José Silva de Azevedo Neto, nº 200, Rio de Janeiro/RJ<br />Atendimento em todo o Brasil · <a href="./privacidade">Acesse nossa Política de Privacidade</a></div>
+        <img class="logo" src="./assets/images/logo.svg" alt="Souza &amp; Nunes Consultoria Empresarial" width="753" height="284" loading="lazy" />
+        <div>Souza &amp; Nunes Consultoria Empresarial · Av. José Silva de Azevedo Neto, nº 200, Rio de Janeiro/RJ<br />Atendimento em todo o Brasil · <a href="./privacidade">Acesse nossa Política de Privacidade</a></div>
         <div>Conteúdo informativo. Não substitui a análise do caso concreto. Publicidade em conformidade com o Provimento 205/2021 da OAB.</div>
       </div>
     </footer>
@@ -1919,7 +2037,7 @@
 
       .wa-form input:focus {
         outline: none;
-        border-color: var(--violet);
+        border-color: var(--verde-profundo);
       }
 
       .wa-form .button {

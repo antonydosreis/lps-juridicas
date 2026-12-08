@@ -3,17 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-    <link rel="canonical" href="https://SEUDOMINIO.com.br/privacidade" />
-    <title>Política de Privacidade — Guilherme Nunes Advocacia</title>
-    <meta name="description" content="Saiba como o escritório Guilherme Nunes Advocacia coleta, usa e protege seus dados pessoais de acordo com a LGPD." />
+    <link rel="canonical" href="https://braco.falarcomadvogado.com.br/privacidade" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#111111" />
+    <title>Política de Privacidade — Souza &amp; Nunes Consultoria Empresarial</title>
+    <meta name="description" content="Saiba como a Souza &amp; Nunes Consultoria Empresarial coleta, usa e protege seus dados pessoais de acordo com a LGPD." />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&display=swap" rel="stylesheet" />
 
     <style>
       :root {
-        --font-family: 'Manrope', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-        --font-heading: 'Lora', Georgia, serif;
+        --font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        --font-heading: var(--font-family);
         --base-font-size: 17px;
         --base-line-height: 1.6;
         --title-font-size: 2rem;
@@ -24,29 +26,27 @@
         --section-vertical-spacing: 64px;
         --base-gap: 24px;
 
-        --ink: #140a2b;
-        --plum: #24123f;
-        --plum-2: #2f1a52;
-        --gold: #c9a24a;
-        --gold-soft: #e5cf8f;
-        --violet: #6d3ae0;
-        --paper: #f7f4fb;
-        --paper-2: #efeaf6;
-        --text-color: #23163f;
-        --text-muted: #6b5f86;
+        /* Paleta do manual de marca Souza & Nunes (2026) */
+        --verde-vital: #6bba79;
+        --preto: #111111;
+        --branco: #ededed;
+        --verde-nevoa: #ecfff9;
+        --verde-profundo: #2f4743;
+        --text-color: var(--preto);
+        --text-muted: #4d5957;
 
-        --background-color: var(--paper);
-        --theme-color: var(--plum);
-        --border-color: rgba(36, 18, 63, 0.14);
+        --background-color: var(--branco);
+        --theme-color: var(--verde-profundo);
+        --border-color: rgba(17, 17, 17, 0.14);
         --border-light: rgba(255, 255, 255, 0.14);
         --card-bg: #ffffff;
         --shadow: rgba(0, 0, 0, 0.08);
 
-        --button-background-color: var(--gold);
-        --button-text-color: var(--ink);
-        --base-border-radius: 8px;
+        --button-background-color: var(--verde-vital);
+        --button-text-color: var(--preto);
+        --base-border-radius: 12px;
 
-        --background-color-foreground: var(--paper-2);
+        --background-color-foreground: var(--verde-nevoa);
         --text-color-foreground: var(--text-muted);
 
         --section-vertical-spacing-desktop: 88px;
@@ -96,7 +96,7 @@
         font-family: var(--font-heading);
         font-weight: 600;
         line-height: var(--title-line-height);
-        letter-spacing: -0.01em;
+        letter-spacing: -0.025em;
       }
 
       a {
@@ -119,7 +119,7 @@
       h1 span,
       h2 span,
       h3 span {
-        color: var(--violet);
+        color: var(--verde-profundo);
       }
 
       .button {
@@ -141,7 +141,7 @@
       }
 
       .button:hover {
-        background-color: var(--gold-soft);
+        background-color: var(--verde-nevoa);
         transform: translateY(-2px);
       }
       .button.-ghost {
@@ -155,8 +155,13 @@
 
       .button:focus-visible,
       a:focus-visible {
-        outline: 3px solid var(--violet);
+        outline: 3px solid var(--verde-profundo);
         outline-offset: 3px;
+      }
+
+      .section.-dark :focus-visible,
+      .section.-ink :focus-visible {
+        outline-color: var(--verde-vital);
       }
 
       .section {
@@ -166,11 +171,11 @@
         background-color: var(--background-color-foreground);
       }
       .section.-dark {
-        background-color: var(--plum);
+        background-color: var(--verde-profundo);
         color: #fff;
       }
       .section.-ink {
-        background-color: var(--ink);
+        background-color: var(--preto);
         color: #fff;
       }
       .section .title {
@@ -208,7 +213,7 @@
         position: sticky;
         top: 0;
         z-index: 20;
-        background-color: var(--ink);
+        background-color: var(--preto);
         color: #fff;
         border-bottom: 1px solid var(--border-light);
         padding-block: 0;
@@ -219,10 +224,21 @@
         justify-content: space-between;
         height: 72px;
       }
+      /* Manual: até 100px de largura a logo vai sem o descritivo; a partir de 150px, completa */
       .-nav .logo {
-        height: 40px;
-        width: auto;
-        object-fit: contain;
+        display: block;
+        width: 100px;
+        height: auto;
+      }
+
+      @media (min-width: 768px) {
+        .section.-nav .container {
+          height: 84px;
+        }
+
+        .-nav .logo {
+          width: 160px;
+        }
       }
       .-nav .button {
         padding: 10px 16px;
@@ -232,7 +248,10 @@
     <nav class="section -nav">
       <div class="container">
         <a href="../">
-          <img src="../assets/images/logo.png" alt="Logo Guilherme Nunes Advocacia" class="logo" />
+          <picture>
+            <source media="(min-width: 768px)" srcset="../assets/images/logo.svg" width="753" height="284" />
+            <img src="../assets/images/logo-compacta.svg" alt="Souza &amp; Nunes Consultoria Empresarial" class="logo" width="753" height="284" />
+          </picture>
         </a>
         <a class="button" href="../">Voltar ao Início</a>
       </div>
@@ -267,7 +286,7 @@
         }
         .legal-content h2 {
           font-family: var(--font-heading);
-          color: var(--plum);
+          color: var(--verde-profundo);
           font-size: 1.6rem;
           margin-top: 56px;
           margin-bottom: 24px;
@@ -296,7 +315,7 @@
         }
         .legal-content li::before {
           content: '❯';
-          color: var(--violet);
+          color: var(--verde-profundo);
           display: inline-block;
           width: 24px;
           margin-left: -24px;
@@ -304,22 +323,22 @@
         }
 
         .legal-content strong {
-          color: var(--ink);
+          color: var(--preto);
           font-weight: 700;
         }
         .legal-content a {
-          color: var(--violet);
+          color: var(--verde-profundo);
           text-decoration: underline;
           text-underline-offset: 4px;
         }
         .legal-content a:hover {
-          color: var(--plum);
+          color: var(--verde-profundo);
         }
       </style>
       <section class="section -legal-text">
         <div class="container -small legal-content">
           <h2>1. Introdução</h2>
-          <p>O escritório <strong>Guilherme Nunes Advocacia</strong> valoriza a sua privacidade e garante o sigilo absoluto das informações compartilhadas conosco. Esta Política de Privacidade descreve como coletamos, usamos, armazenamos e protegemos os seus dados pessoais ao acessar nosso site e preencher nossos formulários, em conformidade com a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 - LGPD) e com o Código de Ética e Disciplina da OAB.</p>
+          <p>A <strong>Souza &amp; Nunes Consultoria Empresarial</strong> valoriza a sua privacidade e garante o sigilo absoluto das informações compartilhadas conosco. Esta Política de Privacidade descreve como coletamos, usamos, armazenamos e protegemos os seus dados pessoais ao acessar nosso site e preencher nossos formulários, em conformidade com a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 - LGPD) e com o Código de Ética e Disciplina da OAB.</p>
 
           <h2>2. Quais dados coletamos e por quê?</h2>
           <p>Ao solicitar o nosso <strong>Diagnóstico Patrimonial Gratuito</strong> ou interagir via WhatsApp, solicitamos informações essenciais para compreender o seu contexto familiar e financeiro. Coletamos os seguintes dados:</p>
@@ -362,14 +381,14 @@
             <li><strong>E-mail:</strong> contato@gnadvocacia.adv.br</li>
             <li><strong>Endereço:</strong> Av. José Silva de Azevedo Neto, nº 200 – Barra da Tijuca, Bloco 7 Sala 110, Rio de Janeiro/RJ, CEP 22775-056</li>
           </ul>
-          <p><em>Esta política foi atualizada pela última vez em 10 de Setembro de 2026.</em></p>
+          <p><em>Esta política foi atualizada pela última vez em 7 de dezembro de 2026.</em></p>
         </div>
       </section>
     </main>
 
     <style>
       .footer {
-        background-color: var(--plum);
+        background-color: var(--preto);
         color: rgba(255, 255, 255, 0.6);
         padding: 48px 0;
         font-size: 0.9rem;
@@ -382,18 +401,28 @@
         gap: 24px;
         flex-wrap: wrap;
       }
+      .footer .logo {
+        width: 180px;
+        height: auto;
+        flex-shrink: 0;
+      }
+
       .footer a {
         color: rgba(255, 255, 255, 0.9);
       }
       @media (min-width: 768px) {
         .footer .container {
           flex-direction: row;
+          flex-wrap: nowrap;
+          align-items: center;
+          gap: 48px;
         }
       }
     </style>
     <footer class="footer">
       <div class="container">
-        <div>Guilherme Nunes Advocacia · Av. José Silva de Azevedo Neto, nº 200, Rio de Janeiro/RJ<br />Atendimento em todo o Brasil</div>
+        <img class="logo" src="../assets/images/logo.svg" alt="Souza &amp; Nunes Consultoria Empresarial" width="753" height="284" loading="lazy" />
+        <div>Souza &amp; Nunes Consultoria Empresarial · Av. José Silva de Azevedo Neto, nº 200, Rio de Janeiro/RJ<br />Atendimento em todo o Brasil</div>
       </div>
     </footer>
 

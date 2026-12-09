@@ -1,0 +1,159 @@
+/*
+ * Triagem antes do WhatsApp: perguntas rápidas que separam quem o escritório consegue atender.
+ * A página traz a seção #triagem com as perguntas em JSON; o comportamento está em triagem.js.
+ */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+html body .section.-triagem {
+  padding-block: 64px;
+}
+
+.section.-triagem .subtitle {
+  text-align: center;
+  color: var(--text-color-foreground);
+}
+
+.triagem {
+  width: 100%;
+  max-width: 600px;
+  padding: 24px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--base-border-radius);
+  background: var(--card-bg);
+  box-shadow: 0 10px 30px var(--shadow);
+}
+
+.triagem [hidden] {
+  display: none !important;
+}
+
+.triagem-barra-progresso {
+  height: 6px;
+  margin-bottom: 12px;
+  border-radius: 3px;
+  background: var(--theme-color-foreground);
+  overflow: hidden;
+}
+
+.triagem-barra-progresso span {
+  display: block;
+  width: 0;
+  height: 100%;
+  background: var(--theme-color);
+  transition: width 0.25s ease;
+}
+
+.triagem-contador {
+  font-size: 0.85rem;
+  color: var(--text-color-foreground);
+}
+
+.triagem-titulo {
+  margin-bottom: 16px;
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1.3;
+  outline: none;
+}
+
+.triagem-opcoes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.triagem-opcao {
+  width: 100%;
+  min-height: 52px;
+  padding: 12px 16px;
+  border: 1px solid var(--bord-th);
+  border-radius: var(--base-border-radius);
+  background: var(--background-color);
+  color: var(--text-color);
+  font: inherit;
+  font-weight: 600;
+  line-height: 1.35;
+  text-align: left;
+  cursor: pointer;
+}
+
+@media (hover: hover) {
+  .triagem-opcao:hover {
+    border-color: var(--theme-color);
+    background: var(--theme-color-foreground);
+  }
+}
+
+.triagem-opcao:focus-visible,
+.triagem-link:focus-visible {
+  outline: 3px solid var(--theme-color);
+  outline-offset: 2px;
+}
+
+.triagem-link {
+  margin-top: 16px;
+  padding: 8px 0;
+  border: none;
+  background: none;
+  color: var(--text-color-foreground);
+  font: inherit;
+  font-size: 0.9rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.triagem-resultado p + p {
+  margin-top: 12px;
+}
+
+.triagem-resultado .triagem-acao {
+  margin-top: 24px;
+  text-align: center;
+}
+
+html body .triagem a.button[href^='https://wa.me']:not(:has(img))::after {
+  content: 'Suas respostas já vão na mensagem';
+}
+
+/* No lugar do botão flutuante do WhatsApp: leva à triagem e some enquanto ela está na tela */
+.triagem-flutuante {
+  position: fixed;
+  right: 32px;
+  bottom: 32px;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  padding: 0 28px;
+  border-radius: 28px;
+  background: var(--theme-color);
+  color: #fff;
+  font-weight: 800;
+  box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.25s ease;
+}
+
+.triagem-flutuante.-escondido {
+  transform: translateY(120px);
+  visibility: hidden;
+}
+
+@media (max-width: 767px) {
+  .triagem-flutuante {
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: 0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+}

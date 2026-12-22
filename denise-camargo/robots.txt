@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://denise-camargo.falarcomadvogado.com.br/sitemap.xml

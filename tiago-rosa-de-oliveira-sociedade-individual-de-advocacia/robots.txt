@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tiago-rosa-de-oliveira-sociedade-individual-de-advocacia.falarcomadvogado.com.br/sitemap.xml
